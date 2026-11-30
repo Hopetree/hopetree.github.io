@@ -71,7 +71,7 @@ export default defineConfig({
       { text: 'Home', link: '/' },
       { text: '个人博客', link: 'https://tendcode.com' }
     ],
-    // update date:2026-11-29 02:30:14
+    // update date:2026-12-01 02:31:59
     sidebar: {
   "/blog/1/": [
     {
@@ -1290,6 +1290,10 @@ export default defineConfig({
       "text": "GitHub 周榜解读",
       "collapsed": false,
       "items": [
+        {
+          "text": "GitHub 周榜解读 · 2026.11.24–11.29",
+          "link": "/blog/15/github-weekly-rank-20261129"
+        },
         {
           "text": "GitHub 周榜解读 · 2026.11.18–11.23",
           "link": "/blog/15/github-weekly-rank-20261123"
