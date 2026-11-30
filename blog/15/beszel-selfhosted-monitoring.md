@@ -40,7 +40,7 @@ hub 是单个容器，agent 是单个静态二进制，不需要 Python、Node�
 
 首页把所有机器排成一张表，能按 CPU、内存、磁盘、网络排序，一眼看出谁在异常。
 
-![Beszel 总览页](https://tendcode.com/media/article/upload/2026/11/23/8f6cceab6b3340248e8fcd7a1a405c5a.png)
+![Beszel 总览页](https://cdn.jsdelivr.net/gh/Hopetree/blog-img@main/2026/beszel/beszel-dashboard.png)
 
 *总览页：所有系统实时排序，磁盘超过阈值会变黄*
 
@@ -191,7 +191,7 @@ services:
 
 单机详情页按卡片排布：CPU、内存、磁盘、磁盘 IO、带宽是基础项，装了 docker 会有容器 CPU / 内存 / 网络，有传感器会有温度，有 GPU 会有显存与功耗。
 
-![Beszel 单机详情页](https://tendcode.com/media/article/upload/2026/11/23/09ab2579868b421091704f323690040c.png)
+![Beszel 单机详情页](https://cdn.jsdelivr.net/gh/Hopetree/blog-img@main/2026/beszel/beszel-system.png)
 
 *单机详情：上半是宿主，右侧是容器维度，下面是温度与 GPU*
 
@@ -211,9 +211,9 @@ services:
 
 阈值按系统单独设置，CPU、内存、磁盘、带宽、温度、负载、离线都能配。通知渠道相当全：Telegram、Slack、Discord、企业微信、飞书、Bark、Gotify、ntfy、Pushover、PagerDuty 系的 OpsGenie，以及通用 webhook。
 
-![Beszel 通知设置](https://tendcode.com/media/article/upload/2026/11/23/6cc40fd92f9a4854b23f72b624bcbc74.png)
+![Beszel 通知设置](https://cdn.jsdelivr.net/gh/Hopetree/blog-img@main/2026/beszel/beszel-notifications.png)
 
-*通知设置：一个系统可以挂多个渠道，按告警类型分*
+*通知设置：邮件与 Webhook / Push 可以并存，填完地址能直接测试*
 
 磁盘 S.M.A.R.T. 报失败会自动触发通知，不用自己写规则。这一点对机械盘多的机器挺实用。
 
