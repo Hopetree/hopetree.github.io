@@ -71,7 +71,7 @@ export default defineConfig({
       { text: 'Home', link: '/' },
       { text: '个人博客', link: 'https://tendcode.com' }
     ],
-    // update date:2026-12-01 02:31:59
+    // update date:2026-12-02 02:30:11
     sidebar: {
   "/blog/1/": [
     {
