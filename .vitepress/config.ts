@@ -71,7 +71,7 @@ export default defineConfig({
       { text: 'Home', link: '/' },
       { text: '个人博客', link: 'https://tendcode.com' }
     ],
-    // update date:2026-12-02 02:30:11
+    // update date:2026-12-06 02:30:17
     sidebar: {
   "/blog/1/": [
     {
@@ -1256,6 +1256,10 @@ export default defineConfig({
       "text": "HN 周榜解读",
       "collapsed": false,
       "items": [
+        {
+          "text": "Hacker News 周榜解读 · 2026.11.27–12.03",
+          "link": "/blog/15/hn-weekly-20261203"
+        },
         {
           "text": "Hacker News 周榜解读 · 2026.11.20–11.26",
           "link": "/blog/15/hn-weekly-20261126"
