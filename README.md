@@ -299,6 +299,7 @@ npm run docs:build
 		- [AI 大模型周榜 · 2026.10.21–10.27](/blog/15/ai-weekly-20261027.md)
 		- [AI 大模型周榜 · 2026.10.14–10.20](/blog/15/ai-weekly-20261020.md)
 	- HN 周榜解读
+		- [Hacker News 周榜解读 · 2026.11.27–12.03](/blog/15/hn-weekly-20261203.md)
 		- [Hacker News 周榜解读 · 2026.11.20–11.26](/blog/15/hn-weekly-20261126.md)
 		- [Hacker News 周榜解读 · 2026.11.13–11.19](/blog/15/hn-weekly-20261119.md)
 		- [Hacker News 周榜解读 · 2026.11.06–11.12](/blog/15/hn-weekly-20261112.md)
