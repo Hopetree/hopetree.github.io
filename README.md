@@ -308,6 +308,7 @@ npm run docs:build
 		- [Hacker News 周榜解读 · 2026.10.16–10.22](/blog/15/hn-weekly-20261022.md)
 		- [Hacker News 周榜解读 · 2026.10.09–10.15](/blog/15/hn-weekly-20261015.md)
 	- GitHub 周榜解读
+		- [GitHub 周榜解读 · 2026.12.01–12.06](/blog/15/github-weekly-rank-20261206.md)
 		- [GitHub 周榜解读 · 2026.11.24–11.29](/blog/15/github-weekly-rank-20261129.md)
 		- [GitHub 周榜解读 · 2026.11.18–11.23](/blog/15/github-weekly-rank-20261123.md)
 		- [GitHub 周榜解读 · 2026.11.10–11.15](/blog/15/github-weekly-rank-20261115.md)
